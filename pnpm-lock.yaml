@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       rethinkdb-ts:
-        specifier: ^2.7.0
-        version: 2.7.0
+        specifier: ^3.0.0
+        version: 3.0.0
     devDependencies:
       '@antelopejs/core':
         specifier: ~1.25.0
@@ -2075,9 +2075,9 @@ packages:
     resolution: {integrity: sha512-oMA2dcrw6u0YfxJQXm342bFKX/E4sG9rbTzO9ptUcR/e8A33cHuvStiYOwH7fszkZlZ1z/ta9AAoPk2F4qIOHA==}
     engines: {node: '>=18'}
 
-  rethinkdb-ts@2.7.0:
-    resolution: {integrity: sha512-dKgkAppl/L8HX7h12rrs+cqT/uH8Cgq/tyyNEq6a8Sr9JCUpQYOpWPX8WAx6iAwJJbwBp79IpgHzpo/8MP0pdg==}
-    engines: {node: '>=18.x <=22.x'}
+  rethinkdb-ts@3.0.0:
+    resolution: {integrity: sha512-UwZeYd7zH1UkqJFChpw8Qv1qykjitlb3ApH3kOGtB06I7D7q9NeKaGQN/txrQZUmYcy5p6McjqsVttIQOdsKjA==}
+    engines: {node: '>=20.x <=24.x'}
 
   retry@0.12.0:
     resolution: {integrity: sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==}
@@ -4212,7 +4212,7 @@ snapshots:
       onetime: 7.0.0
       signal-exit: 4.1.0
 
-  rethinkdb-ts@2.7.0: {}
+  rethinkdb-ts@3.0.0: {}
 
   retry@0.12.0: {}
 

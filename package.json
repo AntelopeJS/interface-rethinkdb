@@ -55,7 +55,7 @@
     "suppressions:update": "antelopejs-suppressions --update"
   },
   "dependencies": {
-    "rethinkdb-ts": "^2.7.0"
+    "rethinkdb-ts": "^3.0.0"
   },
   "devDependencies": {
     "@antelopejs/core": "~1.25.0",
