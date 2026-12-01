@@ -72,7 +72,7 @@ The RethinkDB driver is the runtime dependency:
 
 | Package        | Range    |
 | -------------- | -------- |
-| `rethinkdb-ts` | `^2.7.0` |
+| `rethinkdb-ts` | `^3.0.0` |
 
 ## Contributing
 
