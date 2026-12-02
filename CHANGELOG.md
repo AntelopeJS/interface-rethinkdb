@@ -1,5 +1,43 @@
 # Changelog
 
+## v0.1.3
+
+[compare changes](https://github.com/AntelopeJS/interface-rethinkdb/compare/v0.1.2...v0.1.3)
+
+### 🩹 Fixes
+
+- **deps:** Update dependency rethinkdb-ts to v3 ([#72](https://github.com/AntelopeJS/interface-rethinkdb/pull/72))
+
+### 📦 Build
+
+- **ci:** Move to the trunk CI with the merge queue ([#53](https://github.com/AntelopeJS/interface-rethinkdb/pull/53))
+- Move to tooling-configs 0.10.7 and pnpm 10.34.9 with a 24 hour release age ([#57](https://github.com/AntelopeJS/interface-rethinkdb/pull/57))
+- **ci:** Sync to tooling-configs 0.10.12 ([#60](https://github.com/AntelopeJS/interface-rethinkdb/pull/60))
+- **deps:** Move to tooling-configs 0.10.14 ([#63](https://github.com/AntelopeJS/interface-rethinkdb/pull/63))
+- **deps:** Move to tooling-configs 0.10.15 ([#64](https://github.com/AntelopeJS/interface-rethinkdb/pull/64))
+- **deps:** Move to tooling-configs 0.10.18 ([#69](https://github.com/AntelopeJS/interface-rethinkdb/pull/69))
+
+### 🏡 Chore
+
+- **deps:** Update dependency oxlint-tsgolint to v7.0.2008 ([#58](https://github.com/AntelopeJS/interface-rethinkdb/pull/58))
+- **deps:** Update antelopejs tooling configs ([#61](https://github.com/AntelopeJS/interface-rethinkdb/pull/61))
+- **deps:** Update dependency @antelopejs/core to ~1.24.0 ([#62](https://github.com/AntelopeJS/interface-rethinkdb/pull/62))
+- **deps:** Update dependency @antelopejs/core to v1.24.12 ([#65](https://github.com/AntelopeJS/interface-rethinkdb/pull/65))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.16 ([#66](https://github.com/AntelopeJS/interface-rethinkdb/pull/66))
+- **deps:** Update dependency @antelopejs/core to ~1.25.0 ([#68](https://github.com/AntelopeJS/interface-rethinkdb/pull/68))
+- **deps:** Update dependency release-it to v21 ([#70](https://github.com/AntelopeJS/interface-rethinkdb/pull/70))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.19 ([#67](https://github.com/AntelopeJS/interface-rethinkdb/pull/67))
+- **deps:** Update dependency @antelopejs/core to v1.25.2 ([#73](https://github.com/AntelopeJS/interface-rethinkdb/pull/73))
+
+### 🤖 CI
+
+- Re-sync the AntelopeJS pack for the release app ([#55](https://github.com/AntelopeJS/interface-rethinkdb/pull/55))
+- Stop forwarding the retired RELEASE_GITHUB_TOKEN ([#56](https://github.com/AntelopeJS/interface-rethinkdb/pull/56))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.1.2
 
 [compare changes](https://github.com/AntelopeJS/interface-rethinkdb/compare/v0.1.1...v0.1.2)
