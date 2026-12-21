@@ -42,7 +42,7 @@
     "lint": "oxlint",
     "prepack": "pnpm run build",
     "release": "pnpm run lint && pnpm run typecheck && pnpm run prepack && release-it",
-    "test": "pnpm run build",
+    "test": "pnpm run build && node --test src/test/*.test.ts",
     "format:check": "oxfmt --check .",
     "knip": "knip",
     "prepare": "node -e \"const{existsSync}=require('fs'),{spawnSync}=require('child_process');const env=Object.assign({},process.env,{GIT_DIR:'.git',GIT_WORK_TREE:'.'});const run=(command,stdio)=>spawnSync(command,{env,stdio,shell:true}).status;if(existsSync('.git')&&run('git rev-parse --git-dir','ignore')===0&&run('lefthook version','ignore')===0)process.exitCode=run('lefthook install','inherit')\"",
