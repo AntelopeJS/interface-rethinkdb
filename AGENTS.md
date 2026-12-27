@@ -9,8 +9,8 @@ The AntelopeJS interface for native RethinkDB queries, published as `@antelopejs
 
 ## Tests
 
-- The repository has no test suites. `pnpm test` only builds `dist` with `tsc`, so `pnpm run checks` proves the package compiles and emits.
-- `pnpm run checks` does not run the documentation check. CI runs it through the `docs-files` input in `.github/workflows/ci.yml`. To run it locally, clone `AntelopeJS/tooling-configs` at `v0.0.9` (the ref ci-node pins), run `npm ci --prefix <clone>/actions/docs --omit=dev --ignore-scripts`, then run `node <clone>/actions/docs/check.mjs --files "$(printf 'README.md\ndocs')"` from this repository.
+- `pnpm test` builds `dist`, then runs `src/test/contract.test.ts` with `node --test`. `src/test/run-query-result.ts` holds type assertions on the result of `RunQuery`, which `pnpm run typecheck` checks.
+- `pnpm run checks` runs the documentation check in its `ci:gates` step, on the `docs-files` of `.github/workflows/ci.yml`. To run it alone: `npx -y --loglevel=error github:AntelopeJS/.github#v2 docs`.
 
 ## Shipped files
 
