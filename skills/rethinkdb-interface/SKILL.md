@@ -64,6 +64,7 @@ ImplementInterface(rethinkdbInterface, {
 - Never call `.run()` on a query in consumer code — consumers have no connection. Always execute through `RunQuery`; the implementing module manages the connection.
 - `RunQuery` always returns a Promise, even for cursors/atomic values, because it crosses an AsyncProxy.
 - Calls made before an implementation attaches are queued by the AsyncProxy and resolve once a provider registers — they do not fail fast. A missing provider therefore looks like a hang, not an error. Under the AntelopeJS test harness (test-stub mode) it instead rejects immediately with the "Interface function called without implementation in test environment" error.
+- Do not pass a changefeed (`changes()`) to `RunQuery`. `@antelopejs/rethinkdb` resolves it with only the first batch, often an empty array, and later changes never reach you.
 - `r.now()`, `r.uuid()`, etc. build ReQL terms evaluated server-side at execution time, not local values.
 - `@antelopejs/interface-core` is a peer dependency; the host project provides it.
 
