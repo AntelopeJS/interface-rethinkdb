@@ -44,7 +44,7 @@ const overdueLoans = await RunQuery(
 );
 ```
 
-`RunQuery(query, options?)` returns `Promise<QueryResult>`. `QueryResult` (exported as a type) is any value a query can resolve to: a JSON value, a `Date`, bytes, or `undefined`. The implementing module runs the query and the interface cannot check its answer against the query, so the result is not typed as `query.run()` would be. Narrow it before reading a field, for example with a guard that checks `typeof result.errors === "number"` for a write result (`isWriteResult` above, typed `result is QueryResult & WriteResult` with `WriteResult` from `rethinkdb-ts`).
+`RunQuery(query, options?)` returns `Promise<QueryResult>`. `QueryResult` (exported as a type) is any value a query can resolve to: a JSON value, a `Date`, bytes, or `undefined`. The implementing module runs the query and the interface cannot check its answer against the query, so the result is not typed as `query.run()` would be. Narrow it before reading a field, for example with a guard that checks `typeof result.errors === "number"` for a write result (`isWriteResult` above, typed `result is QueryResult & WriteResult` with `WriteResult` from `rethinkdb-ts`). A module that imports from `rethinkdb-ts` adds `rethinkdb-ts@^3.0.0` to its own dependencies.
 
 ## Providing (implementer modules only)
 
