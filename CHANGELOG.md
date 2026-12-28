@@ -1,5 +1,38 @@
 # Changelog
 
+## v0.2.0
+
+[compare changes](https://github.com/AntelopeJS/interface-rethinkdb/compare/v0.1.3...v0.2.0)
+
+### 📖 Documentation
+
+- Fix false statements on changefeeds, types, tests and releases ([#89](https://github.com/AntelopeJS/interface-rethinkdb/pull/89))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @antelopejs/core to v1.25.3 ([#74](https://github.com/AntelopeJS/interface-rethinkdb/pull/74))
+- **deps:** Update antelopejs tooling configs ([#75](https://github.com/AntelopeJS/interface-rethinkdb/pull/75))
+- **deps:** Update dependency @types/node to ^22.20.7 ([#76](https://github.com/AntelopeJS/interface-rethinkdb/pull/76))
+- **deps:** Update non-major dependencies ([#77](https://github.com/AntelopeJS/interface-rethinkdb/pull/77))
+- **deps:** Update dependency @antelopejs/core to v1.25.5 ([#78](https://github.com/AntelopeJS/interface-rethinkdb/pull/78))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.11.0 ([#79](https://github.com/AntelopeJS/interface-rethinkdb/pull/79))
+- **deps:** Update dependency @antelopejs/core to ~1.26.0 ([#81](https://github.com/AntelopeJS/interface-rethinkdb/pull/81))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.7 ([#80](https://github.com/AntelopeJS/interface-rethinkdb/pull/80))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.8 ([#82](https://github.com/AntelopeJS/interface-rethinkdb/pull/82))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.9 ([#84](https://github.com/AntelopeJS/interface-rethinkdb/pull/84))
+- **deps:** Update antelopejs packages ([#83](https://github.com/AntelopeJS/interface-rethinkdb/pull/83))
+- **deps:** Update antelopejs packages ([#86](https://github.com/AntelopeJS/interface-rethinkdb/pull/86))
+- **deps:** Update antelopejs packages ([#87](https://github.com/AntelopeJS/interface-rethinkdb/pull/87))
+- **deps:** Update antelopejs packages ([#88](https://github.com/AntelopeJS/interface-rethinkdb/pull/88))
+
+### ✅ Tests
+
+- Run a contract test in pnpm test ([#85](https://github.com/AntelopeJS/interface-rethinkdb/pull/85))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.1.3
 
 [compare changes](https://github.com/AntelopeJS/interface-rethinkdb/compare/v0.1.2...v0.1.3)
