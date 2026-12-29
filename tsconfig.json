@@ -7,8 +7,6 @@
     "strict": true,
     "esModuleInterop": true,
     "rewriteRelativeImportExtensions": true,
-    "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
     "declaration": true,
     "sourceMap": true,
     "outDir": "dist",
